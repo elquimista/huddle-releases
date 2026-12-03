@@ -3,6 +3,15 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 1.7.0</title>
+      <pubDate>Thu, 03 Dec 2026 21:16:45 GMT</pubDate>
+      <sparkle:version>1215</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Settings &amp;gt; Audio, a new tab, chooses the microphone and the speaker: &amp;quot;Same as System&amp;quot;, which follows Sound settings as they change, or any of the Mac&amp;#x27;s devices. Calls of both kinds use them, as do their ringing and sounds, and voice messages record from the microphone. A device that isn&amp;#x27;t plugged in is used again when it is, macOS&amp;#x27;s meanwhile.&lt;/li&gt;&lt;li&gt;During a call, the button beside Mute has the same choices, and the call switches at once, without starting over.&lt;/li&gt;&lt;li&gt;A call ringing in shows above other apps&amp;#x27; alerts at the top right of the screen, rather than behind them.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v1.7.0/Huddle-1.7.0.zip" length="64342760" type="application/octet-stream" sparkle:edSignature="PleDLqX2wkLi9hUU2xpIdVQYaeg7lWrZ5ppL8ZsqungZPPCz9EopxjBXmCQgaJpuDGjfcLk7iQrUJDcsCLrABg==" />
+    </item>
+    <item>
       <title>Huddle 1.6.0</title>
       <pubDate>Thu, 03 Dec 2026 16:05:04 GMT</pubDate>
       <sparkle:version>1211</sparkle:version>
