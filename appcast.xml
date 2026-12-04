@@ -3,6 +3,16 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 0.13.18</title>
+      <pubDate>Fri, 04 Dec 2026 19:05:45 GMT</pubDate>
+      <sparkle:version>218</sparkle:version>
+      <sparkle:shortVersionString>0.13.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>13.99</sparkle:maximumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Schedule a message to send later: right-click Send, or choose Room &amp;gt; Schedule Message…, for in an hour, tomorrow at 9:00, next Monday at 9:00, or any time you choose. Where your server offers it, the server sends it at its time, even with Huddle closed; otherwise Huddle sends it, if it&amp;#x27;s open then. A line above the message box says when the room&amp;#x27;s next one goes, and Room &amp;gt; Scheduled Messages… lists them all, to send now, edit, give another time, or delete. Mention @room in one to remind the whole room.&lt;/li&gt;&lt;li&gt;Saving a picture from the viewer works: its save panel now takes your typing, Return and Escape.&lt;/li&gt;&lt;li&gt;A picture or recording saved under a name you type keeps its extension (macOS 13&amp;#x27;s save panel selected it too, so it went), so it opens as what it is.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Huddle 1.0 and later need macOS 14; on macOS 14 or later, update to those instead.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v0.13.18/Huddle-0.13.18.zip" length="65240783" type="application/octet-stream" sparkle:edSignature="0h6Cbi+G9zg/T+BU4ZNR+ln5viDL8prG79Dm1EAxfqK9MzsdGQhfxzzy8Xxz+3fqgh2OwYLs8hKOjnbT0umVCg==" />
+    </item>
+    <item>
       <title>Huddle 1.8.0</title>
       <pubDate>Fri, 04 Dec 2026 07:15:30 GMT</pubDate>
       <sparkle:version>1216</sparkle:version>
