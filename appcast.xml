@@ -3,6 +3,15 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 1.9.0</title>
+      <pubDate>Fri, 04 Dec 2026 19:08:59 GMT</pubDate>
+      <sparkle:version>1221</sparkle:version>
+      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Schedule a message to send later: right-click Send, or choose Room &amp;gt; Schedule Message…, for in an hour, tomorrow at 9:00, next Monday at 9:00, or any time you choose. Where your server offers it, the server sends it at its time, even with Huddle closed; otherwise Huddle sends it, if it&amp;#x27;s open then. A line above the message box says when the room&amp;#x27;s next one goes, and Room &amp;gt; Scheduled Messages… lists them all, to send now, edit, give another time, or delete. Mention @room in one to remind the whole room.&lt;/li&gt;&lt;li&gt;Saving a picture from the viewer works: its save panel now takes your typing, Return and Escape.&lt;/li&gt;&lt;li&gt;A picture or recording saved under a name you type keeps its extension, so it opens as what it is.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v1.9.0/Huddle-1.9.0.zip" length="64766687" type="application/octet-stream" sparkle:edSignature="l8EDvljNL29i7VL7rHn0db27C5XvFWouHE9tGdna9GUjRmxPK0+1L+Xa/joA6BG4hU6odCzo3DacJi41c0ZtBw==" />
+    </item>
+    <item>
       <title>Huddle 0.13.18</title>
       <pubDate>Fri, 04 Dec 2026 19:05:45 GMT</pubDate>
       <sparkle:version>218</sparkle:version>
