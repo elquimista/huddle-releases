@@ -3,6 +3,15 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 1.8.0</title>
+      <pubDate>Fri, 04 Dec 2026 07:15:30 GMT</pubDate>
+      <sparkle:version>1216</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Huddle&amp;#x27;s alerts have a sound of their own: two warm notes rising, made for Huddle, in place of the sound every app&amp;#x27;s alerts make.&lt;/li&gt;&lt;li&gt;Settings &amp;gt; Notifications &amp;gt; Sound, in place of Play sound, chooses it, two more of Huddle&amp;#x27;s (Bubble and Glint), any of macOS&amp;#x27;s alert tones as Messages offers them (Note, Rebound, Tri-Tone and the rest), or None. Each plays as you choose it. Play sound turned off is None.&lt;/li&gt;&lt;li&gt;macOS plays alert sounds from your Sounds folder, so the one chosen is kept there (~/Library/Sounds, as &amp;quot;Huddle&amp;quot; or &amp;quot;Huddle Note&amp;quot;), and System Settings &amp;gt; Sound lists it too.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v1.8.0/Huddle-1.8.0.zip" length="64593027" type="application/octet-stream" sparkle:edSignature="+9sH0zD0LPiHiYRIQX3izMCxGsStfzznk2JsVxQLjIhb5LuuTw2MgFd5jb6nrLOLnQpQrEciDpgeLSMkXewsCA==" />
+    </item>
+    <item>
       <title>Huddle 0.13.17</title>
       <pubDate>Fri, 04 Dec 2026 07:09:29 GMT</pubDate>
       <sparkle:version>215</sparkle:version>
