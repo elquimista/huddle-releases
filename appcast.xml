@@ -3,6 +3,16 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 0.13.20</title>
+      <pubDate>Thu, 17 Dec 2026 19:47:44 GMT</pubDate>
+      <sparkle:version>235</sparkle:version>
+      <sparkle:shortVersionString>0.13.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>13.99</sparkle:maximumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Link previews: a link to a web page gets a card under its message, made by your server as Element&amp;#x27;s are. YouTube and Vimeo videos, and links to video files, play right in the card, with Open in Browser beside them. Hide a card with its ×, or Hide Link Preview in the message&amp;#x27;s menu; Settings ▸ Privacy turns them all off, or on in encrypted rooms.&lt;/li&gt;&lt;li&gt;Hide a picture, sticker or video: choose Hide Image (or Hide Sticker, Hide Video) in its menu or the hover bar&amp;#x27;s More, or Hide in the picture viewer. A small tile takes its place, and nothing downloads while it&amp;#x27;s hidden; click the tile, or choose Show Image, to see it again. It stays hidden in the room, its threads, pinned messages and Media and Files, on this Mac only, as Element keeps it.&lt;/li&gt;&lt;li&gt;Quicker switching: going back to an account, or to one of the last few spaces or rooms you opened, shows it as you left it, at once, rather than building it again.&lt;/li&gt;&lt;li&gt;Long conversations stay smooth. Huddle now draws only the messages near the ones you&amp;#x27;re reading, so scrolling far back no longer gets slower, or takes more memory, the further you go, and your place holds as earlier messages load above it.&lt;/li&gt;&lt;li&gt;In the compact room list, a room where someone is typing shows three small dots.&lt;/li&gt;&lt;li&gt;Room pictures in the room list have a fine rim, so one in the accent colour keeps its edge on the selected row.&lt;/li&gt;&lt;li&gt;In Bubbles, read receipts sit beside a message&amp;#x27;s last bubble (a picture&amp;#x27;s caption rather than the picture), level with its text.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Huddle 1.0 and later need macOS 14; on macOS 14 or later, update to those instead.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v0.13.20/Huddle-0.13.20.zip" length="65698714" type="application/octet-stream" sparkle:edSignature="cP4HAly8I34LHCoG74pXm+DZGF+JODVpjnnsUo8Yg9ph6cKbdTccoyuQsjomNEHIh5ZgoRX/uIXCZp53tSEZCQ==" />
+    </item>
+    <item>
       <title>Huddle 0.13.19</title>
       <pubDate>Tue, 08 Dec 2026 14:10:42 GMT</pubDate>
       <sparkle:version>220</sparkle:version>
