@@ -3,6 +3,15 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 1.10.1</title>
+      <pubDate>Thu, 17 Dec 2026 22:39:32 GMT</pubDate>
+      <sparkle:version>1245</sparkle:version>
+      <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Smoother typing and scrolling: typing in the message box, moving the cursor, and switching rooms no longer redraw the rest of the conversation or re-parse formatted messages, tables, links and custom emoji on every hover or update.&lt;/li&gt;&lt;li&gt;Lower memory and CPU use across kept rooms and accounts: rooms and accounts kept drawn out of sight pause GIFs, animated custom emoji, inline video players, and window-resize relayouts until shown again; custom emoji and sticker caches are bounded with LRU eviction; and voice messages decode with far fewer allocations.&lt;/li&gt;&lt;li&gt;Faster large rooms and sidebar updates: loading room members, `@` mention suggestions, Room Info, direct-chat filing, and space rail badges scale cleanly in large rooms and accounts, and duplicate concurrent media downloads are coalesced.&lt;/li&gt;&lt;li&gt;Quieter in the background: presence heartbeats, section sync, settings checks, and search indexing pause or coalesce when Huddle is idle or not in front, and the app bundle is smaller (~13 MB lighter).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v1.10.1/Huddle-1.10.1.zip" length="77416103" type="application/octet-stream" sparkle:edSignature="w/4RJjBoFFNWYg8hnydb3YTGfgJspHPcAPBp0JaB/UYgtWijckrwLQAsYwrO2/J4dk+qqXIvB4RZJnIsLVOZAw==" />
+    </item>
+    <item>
       <title>Huddle 0.13.21</title>
       <pubDate>Thu, 17 Dec 2026 22:29:37 GMT</pubDate>
       <sparkle:version>238</sparkle:version>
