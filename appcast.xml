@@ -3,6 +3,16 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 0.12.1</title>
+      <pubDate>Fri, 18 Dec 2026 02:32:48 GMT</pubDate>
+      <sparkle:version>239</sparkle:version>
+      <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>12.99</sparkle:maximumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;First release for macOS 12 Monterey (Apple Silicon and Intel universal), carrying all Huddle 1.10.1 / 0.13.21 features and performance optimizations.&lt;/li&gt;&lt;li&gt;Includes macOS 12 WebKit compatibility for Element Call voice calls and 1:1 Matrix VoIP calls, native NSTextView multiline composer, and full end-to-end encryption via Matrix Rust SDK targeting macOS 12.0.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Huddle 0.13.x is for macOS 13 Ventura, and Huddle 1.0 and later are for macOS 14 Sonoma and newer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v0.12.1/Huddle-0.12.1.zip" length="78030786" type="application/octet-stream" sparkle:edSignature="AO8WsesQ4h/SAj8D/3Nn7afykvANP2gK3fkZLP0i6oxzNjdZ9iv34fQFni791fxo3VggOamJCpYPgtp/jhlpAw==" />
+    </item>
+    <item>
       <title>Huddle 1.10.1</title>
       <pubDate>Thu, 17 Dec 2026 22:39:32 GMT</pubDate>
       <sparkle:version>1245</sparkle:version>
