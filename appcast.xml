@@ -3,6 +3,16 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 0.12.4</title>
+      <pubDate>Sat, 19 Dec 2026 09:51:24 GMT</pubDate>
+      <sparkle:version>242</sparkle:version>
+      <sparkle:shortVersionString>0.12.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>12.99</sparkle:maximumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Fixed MainWindow.window, isShowing, and isOnScreen returning nil/false on macOS 12 when WindowGroup overwrote window.identifier, by also matching the adopted primaryWindow.&lt;/li&gt;&lt;li&gt;Fixed overlapping message rows in ConversationTable when messages or thread summaries arrived while a room was hidden out of sight on macOS 12, by re-measuring and re-placing available rows once on return.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Huddle 0.13.x is for macOS 13 Ventura, and Huddle 1.0 and later are for macOS 14 Sonoma and newer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v0.12.4/Huddle-0.12.4.zip" length="78049261" type="application/octet-stream" sparkle:edSignature="Ic3PGJ2MR7WkMj/zZrxnhcASHXcukL2TXotxEBUJnzb239kYlJ2el/4a6UQ8YYqE+VgHCRECdwaCfuDZiLpUBQ==" />
+    </item>
+    <item>
       <title>Huddle 0.13.23</title>
       <pubDate>Sat, 19 Dec 2026 00:54:59 GMT</pubDate>
       <sparkle:version>240</sparkle:version>
