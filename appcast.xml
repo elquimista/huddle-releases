@@ -3,6 +3,16 @@
   <channel>
     <title>Huddle</title>
     <item>
+      <title>Huddle 0.12.7</title>
+      <pubDate>Wed, 30 Dec 2026 20:34:21 GMT</pubDate>
+      <sparkle:version>248</sparkle:version>
+      <sparkle:shortVersionString>0.12.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>12.99</sparkle:maximumSystemVersion>
+      <description>&lt;p&gt;Fixed:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Searching the room list inside a space keeps every letter you type. Each one could replace the last. The search field also stays in place as the list scrolls.&lt;/li&gt;&lt;li&gt;A space&amp;#x27;s name is no longer drawn over the search field.&lt;/li&gt;&lt;li&gt;The Settings window grows and shrinks smoothly from one tab to the next, instead of jumping.&lt;/li&gt;&lt;li&gt;&amp;quot;Audio Settings…&amp;quot; and &amp;quot;Customize Quick Reactions…&amp;quot; open Settings at the right tab.&lt;/li&gt;&lt;li&gt;People you add to a new message go onto a new line when the first is full.&lt;/li&gt;&lt;li&gt;An invitation&amp;#x27;s Accept and Decline fit their buttons, and go on a line of their own in a narrow sidebar.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New on macOS 12, as Huddle has them on newer systems:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Drag a room from one section of the list to another.&lt;/li&gt;&lt;li&gt;Right-click a scheduled message to send it now, edit it, change its time or delete it, and a reminder to change or remove it. Double-click a reminder to go to its message.&lt;/li&gt;&lt;li&gt;A message&amp;#x27;s notification has reactions (👍 👌 ❤️) and Mark as Read beside Reply.&lt;/li&gt;&lt;li&gt;Click a picture you&amp;#x27;ve opened to zoom in where you clicked.&lt;/li&gt;&lt;li&gt;The Send button, the pinned message at the top and other symbols animate as they change.&lt;/li&gt;&lt;li&gt;VoiceOver offers what can be done with a room, a message or a person.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Huddle 0.13.x is for macOS 13 Ventura, and Huddle 1.0 and later are for macOS 14 Sonoma and newer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/elquimista/huddle-releases/releases/download/v0.12.7/Huddle-0.12.7.zip" length="79448125" type="application/octet-stream" sparkle:edSignature="x7LkbvipZHgd+E4DQYjFdgyqTXMlnfqFJ//gm/KWcxOTxbdMgzthKMiyZ8Puy45BG1YPd8daB03iuXjydP54Bw==" />
+    </item>
+    <item>
       <title>Huddle 0.12.6</title>
       <pubDate>Wed, 30 Dec 2026 18:41:17 GMT</pubDate>
       <sparkle:version>247</sparkle:version>
